@@ -1,17 +1,17 @@
 {
- "version": "1.101.0",
- "notes": "rent timing by unit; chart key greatest to least; Net lists rent-only properties under the key; red underline for late months; Set up for this owner checklist; Insights button (option A); first-open speed via remembered results and background warm-up; auto-update with stable/latest channels and the public installers repo; the CAM garble traced to the test generator.",
+ "version": "1.102.0",
+ "notes": "Settings \u203a Start page -- Upload by default, or any page, or the page last used (Nicholas: launching \"somewhere different each time\"); updates fetched with the Mac's curl -- in the built 1.101 the bundled Python had no trusted certificates and every update check failed quietly; found in 1.101's first-run log. Dad's package re-synced with 1.102.",
  "min_macos": "14.0",
  "assets": {
   "x86_64": {
-   "url": "https://github.com/ZimmGit/ZimmPort-releases/releases/download/v1.101.0/ZimmPort-1.101.0-Intel.dmg",
-   "sha256": "fad22036acb8a2c6b05ea2fb97a2a5763f6fa63b3ba50d65c61e3f490a339861",
-   "size": 102103280
+   "url": "https://github.com/ZimmGit/ZimmPort-releases/releases/download/v1.102.0/ZimmPort-1.102.0-Intel.dmg",
+   "sha256": "d1e2f81293328a903d8829d0169722ca9f3131c0f65091b4c90d0ee3d0265e20",
+   "size": 102109017
   },
   "arm64": {
-   "url": "https://github.com/ZimmGit/ZimmPort-releases/releases/download/v1.101.0/ZimmPort-1.101.0-AppleSilicon.dmg",
-   "sha256": "ae6f2928ed18c313b03cbaeedfc62348b8501ab96d601ca3c40f08f3921cb5f5",
-   "size": 96114280
+   "url": "https://github.com/ZimmGit/ZimmPort-releases/releases/download/v1.102.0/ZimmPort-1.102.0-AppleSilicon.dmg",
+   "sha256": "8b5ed07c6938f1a3ff430edc4d026237f99bbe4984c71dda1ae760e597454fc3",
+   "size": 96111470
   }
  }
 }
