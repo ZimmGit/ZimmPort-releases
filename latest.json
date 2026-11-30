@@ -1,17 +1,17 @@
 {
- "version": "1.102.0",
- "notes": "Settings \u203a Start page -- Upload by default, or any page, or the page last used (Nicholas: launching \"somewhere different each time\"); updates fetched with the Mac's curl -- in the built 1.101 the bundled Python had no trusted certificates and every update check failed quietly; found in 1.101's first-run log. Dad's package re-synced with 1.102.",
+ "version": "1.103.0",
+ "notes": "HUD chart key never taller than the chart (scrolls, faded, 'Scroll for more'); rent only folded under the chart as chips; late months a glowing red line; property panel heads gold small caps (B), and Settings' section heads the same; Settings \u203a Updates is now 'Check for updates' and one-click 'Update to x' (no channel menu; this Mac set to every release in its updates.json). Released without ins",
  "min_macos": "14.0",
  "assets": {
   "x86_64": {
-   "url": "https://github.com/ZimmGit/ZimmPort-releases/releases/download/v1.102.0/ZimmPort-1.102.0-Intel.dmg",
-   "sha256": "d1e2f81293328a903d8829d0169722ca9f3131c0f65091b4c90d0ee3d0265e20",
-   "size": 102109017
+   "url": "https://github.com/ZimmGit/ZimmPort-releases/releases/download/v1.103.0/ZimmPort-1.103.0-Intel.dmg",
+   "sha256": "ac65f87ef50c7c864c5f410564cfeb0f81b1ab045c3a1316db1894384d36f9db",
+   "size": 102106500
   },
   "arm64": {
-   "url": "https://github.com/ZimmGit/ZimmPort-releases/releases/download/v1.102.0/ZimmPort-1.102.0-AppleSilicon.dmg",
-   "sha256": "8b5ed07c6938f1a3ff430edc4d026237f99bbe4984c71dda1ae760e597454fc3",
-   "size": 96111470
+   "url": "https://github.com/ZimmGit/ZimmPort-releases/releases/download/v1.103.0/ZimmPort-1.103.0-AppleSilicon.dmg",
+   "sha256": "208c15230a82a22e89424aa9b1b1368d6cf9bce8b24ad08aaed8e5445bccaf18",
+   "size": 96112363
   }
  }
 }
