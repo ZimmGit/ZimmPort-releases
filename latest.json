@@ -1,17 +1,17 @@
 {
- "version": "1.103.0",
- "notes": "HUD chart key never taller than the chart (scrolls, faded, 'Scroll for more'); rent only folded under the chart as chips; late months a glowing red line; property panel heads gold small caps (B), and Settings' section heads the same; Settings \u203a Updates is now 'Check for updates' and one-click 'Update to x' (no channel menu; this Mac set to every release in its updates.json). Released without ins",
+ "version": "2.04.0",
+ "notes": "Settings refreshed -- cards in gold-rule groups (Your books / Sorting / QuickBooks / HUD), compact rows with status pills (A + B); backups, start page, updates, setup file, support and Clear data behind an Advanced\u2026 panel (layout 1); an update turns Check into 'Update to x' and flags Advanced\u2026 W9 done: 1.102 -> 1.103 updated in the app on Nicholas's Mac (safety copy, 1.102 kept in Old files, 1",
  "min_macos": "14.0",
  "assets": {
   "x86_64": {
-   "url": "https://github.com/ZimmGit/ZimmPort-releases/releases/download/v1.103.0/ZimmPort-1.103.0-Intel.dmg",
-   "sha256": "ac65f87ef50c7c864c5f410564cfeb0f81b1ab045c3a1316db1894384d36f9db",
-   "size": 102106500
+   "url": "https://github.com/ZimmGit/ZimmPort-releases/releases/download/v2.04.0/ZimmPort-2.04.0-Intel.dmg",
+   "sha256": "c68c71d4e9f51c06caab70cb02e7171d39d31468bd9775cb0cd087ecd4f83d9c",
+   "size": 102129038
   },
   "arm64": {
-   "url": "https://github.com/ZimmGit/ZimmPort-releases/releases/download/v1.103.0/ZimmPort-1.103.0-AppleSilicon.dmg",
-   "sha256": "208c15230a82a22e89424aa9b1b1368d6cf9bce8b24ad08aaed8e5445bccaf18",
-   "size": 96112363
+   "url": "https://github.com/ZimmGit/ZimmPort-releases/releases/download/v2.04.0/ZimmPort-2.04.0-AppleSilicon.dmg",
+   "sha256": "d1dd9623badbea1ec6b7cd210d6ba0db2345791374afcd7bb76f67e47921c544",
+   "size": 96125879
   }
  }
 }
