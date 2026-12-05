@@ -1,17 +1,17 @@
 {
- "version": "2.04.0",
- "notes": "Settings refreshed -- cards in gold-rule groups (Your books / Sorting / QuickBooks / HUD), compact rows with status pills (A + B); backups, start page, updates, setup file, support and Clear data behind an Advanced\u2026 panel (layout 1); an update turns Check into 'Update to x' and flags Advanced\u2026 W9 done: 1.102 -> 1.103 updated in the app on Nicholas's Mac (safety copy, 1.102 kept in Old files, 1",
+ "version": "2.05.0",
+ "notes": "Portfolio is now a card deck -- the photo in front, Next tosses it behind the rest; arrows, name chips, left/right keys; the edit panel follows the front card and keeps the unsaved guard; photos added from the card or dropped on the deck (owner photos only, Street View parked). Light mode A (Ledger paper) with Dark/Light/Auto in Settings \u203a App \u203a Appearance and a sun/moon in the status bar; new",
  "min_macos": "14.0",
  "assets": {
   "x86_64": {
-   "url": "https://github.com/ZimmGit/ZimmPort-releases/releases/download/v2.04.0/ZimmPort-2.04.0-Intel.dmg",
-   "sha256": "c68c71d4e9f51c06caab70cb02e7171d39d31468bd9775cb0cd087ecd4f83d9c",
-   "size": 102129038
+   "url": "https://github.com/ZimmGit/ZimmPort-releases/releases/download/v2.05.0/ZimmPort-2.05.0-Intel.dmg",
+   "sha256": "a54c3cc92d9782a0c325e112865701fe920b17b430d36d10c323505d61ff6236",
+   "size": 102118241
   },
   "arm64": {
-   "url": "https://github.com/ZimmGit/ZimmPort-releases/releases/download/v2.04.0/ZimmPort-2.04.0-AppleSilicon.dmg",
-   "sha256": "d1dd9623badbea1ec6b7cd210d6ba0db2345791374afcd7bb76f67e47921c544",
-   "size": 96125879
+   "url": "https://github.com/ZimmGit/ZimmPort-releases/releases/download/v2.05.0/ZimmPort-2.05.0-AppleSilicon.dmg",
+   "sha256": "04c626fb7aef8412866d9508a1550077c9d0958f2bf9da6cb27e2ef92a2b9161",
+   "size": 96151656
   }
  }
 }
