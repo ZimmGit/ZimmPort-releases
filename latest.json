@@ -1,17 +1,17 @@
 {
- "version": "2.05.0",
- "notes": "Portfolio is now a card deck -- the photo in front, Next tosses it behind the rest; arrows, name chips, left/right keys; the edit panel follows the front card and keeps the unsaved guard; photos added from the card or dropped on the deck (owner photos only, Street View parked). Light mode A (Ledger paper) with Dark/Light/Auto in Settings \u203a App \u203a Appearance and a sun/moon in the status bar; new",
+ "version": "2.06.0",
+ "notes": "Settings sidebar (option C), Portfolio card deck with owner photos and owner-entered value, purchase and debt, light mode A with Dark/Light/Auto and the status-bar sun/moon (new installs open dark), sidebar on the window's edge. Full suite 202 passed; Intel release check PASS; GitHub arm64 run 47481138581 passed; both .dmgs notarized, lipo -archs x86_64 and arm64 checked; installed on Nicholas's M",
  "min_macos": "14.0",
  "assets": {
   "x86_64": {
-   "url": "https://github.com/ZimmGit/ZimmPort-releases/releases/download/v2.05.0/ZimmPort-2.05.0-Intel.dmg",
-   "sha256": "a54c3cc92d9782a0c325e112865701fe920b17b430d36d10c323505d61ff6236",
-   "size": 102118241
+   "url": "https://github.com/ZimmGit/ZimmPort-releases/releases/download/v2.06.0/ZimmPort-2.06.0-Intel.dmg",
+   "sha256": "66e13bd365cb710c73cad22e077359b9e60e7de37fb1d547207537553fa0f7f2",
+   "size": 102150718
   },
   "arm64": {
-   "url": "https://github.com/ZimmGit/ZimmPort-releases/releases/download/v2.05.0/ZimmPort-2.05.0-AppleSilicon.dmg",
-   "sha256": "04c626fb7aef8412866d9508a1550077c9d0958f2bf9da6cb27e2ef92a2b9161",
-   "size": 96151656
+   "url": "https://github.com/ZimmGit/ZimmPort-releases/releases/download/v2.06.0/ZimmPort-2.06.0-AppleSilicon.dmg",
+   "sha256": "c21c79bcad347fb08e478d2af88b1f70a2227fce74af92d5c560f19693c614db",
+   "size": 96161405
   }
  }
 }
