@@ -1,17 +1,17 @@
 {
- "version": "2.06.0",
- "notes": "Settings sidebar (option C), Portfolio card deck with owner photos and owner-entered value, purchase and debt, light mode A with Dark/Light/Auto and the status-bar sun/moon (new installs open dark), sidebar on the window's edge. Full suite 202 passed; Intel release check PASS; GitHub arm64 run 47481138581 passed; both .dmgs notarized, lipo -archs x86_64 and arm64 checked; installed on Nicholas's M",
+ "version": "2.07.0",
+ "notes": "2.06.0 released and on the latest channel (facelift of every page; HUD Setup C with B meshed in; Occupancy Rows | Cards). On main for 2.07.0, quick suite 168/0: mortgage amortization, Zillow ZIP market line (real file read once in the sandbox, only 33973/33974 kept), deck on both sides, HUD follow-ups with 12-then-Show-all, rent lines as whole words (no change to Nicholas's figures). Next: unit de",
  "min_macos": "14.0",
  "assets": {
   "x86_64": {
-   "url": "https://github.com/ZimmGit/ZimmPort-releases/releases/download/v2.06.0/ZimmPort-2.06.0-Intel.dmg",
-   "sha256": "66e13bd365cb710c73cad22e077359b9e60e7de37fb1d547207537553fa0f7f2",
-   "size": 102150718
+   "url": "https://github.com/ZimmGit/ZimmPort-releases/releases/download/v2.07.0/ZimmPort-2.07.0-Intel.dmg",
+   "sha256": "2f3f2952d8a241bd0e257e32d89aab41075982135e87b7d6036caf68bc6c5dbf",
+   "size": 102152968
   },
   "arm64": {
-   "url": "https://github.com/ZimmGit/ZimmPort-releases/releases/download/v2.06.0/ZimmPort-2.06.0-AppleSilicon.dmg",
-   "sha256": "c21c79bcad347fb08e478d2af88b1f70a2227fce74af92d5c560f19693c614db",
-   "size": 96161405
+   "url": "https://github.com/ZimmGit/ZimmPort-releases/releases/download/v2.07.0/ZimmPort-2.07.0-AppleSilicon.dmg",
+   "sha256": "79e29f3094dcc9d7e4d16c0669253ff3a60893261192985532496c87be98effb",
+   "size": 96188728
   }
  }
 }
