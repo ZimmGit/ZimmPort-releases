@@ -1,17 +1,17 @@
 {
- "version": "2.07.0",
- "notes": "2.06.0 released and on the latest channel (facelift of every page; HUD Setup C with B meshed in; Occupancy Rows | Cards). On main for 2.07.0, quick suite 168/0: mortgage amortization, Zillow ZIP market line (real file read once in the sandbox, only 33973/33974 kept), deck on both sides, HUD follow-ups with 12-then-Show-all, rent lines as whole words (no change to Nicholas's figures). Next: unit de",
+ "version": "2.08.0",
+ "notes": "2.07.0 released and on the latest channel (lipo x86_64 + arm64 checked on both .dmgs; full suite 206/0): mortgage amortization, Zillow market line, deck on both sides, unit details, RentCast value + rent (opt-in, not yet called live), HUD hover box follows the pointer. Next: unit tiles with your own market rent (worktree v208-market-rent), then the map.",
  "min_macos": "14.0",
  "assets": {
   "x86_64": {
-   "url": "https://github.com/ZimmGit/ZimmPort-releases/releases/download/v2.07.0/ZimmPort-2.07.0-Intel.dmg",
-   "sha256": "2f3f2952d8a241bd0e257e32d89aab41075982135e87b7d6036caf68bc6c5dbf",
-   "size": 102152968
+   "url": "https://github.com/ZimmGit/ZimmPort-releases/releases/download/v2.08.0/ZimmPort-2.08.0-Intel.dmg",
+   "sha256": "dceed4f164c351215af1b6709b2c8d373a991b313b918e7029c27adfc0cb7dc8",
+   "size": 102164725
   },
   "arm64": {
-   "url": "https://github.com/ZimmGit/ZimmPort-releases/releases/download/v2.07.0/ZimmPort-2.07.0-AppleSilicon.dmg",
-   "sha256": "79e29f3094dcc9d7e4d16c0669253ff3a60893261192985532496c87be98effb",
-   "size": 96188728
+   "url": "https://github.com/ZimmGit/ZimmPort-releases/releases/download/v2.08.0/ZimmPort-2.08.0-AppleSilicon.dmg",
+   "sha256": "d18d390fd126650b9235f9ade94ed92fd0510b1c180dfc7a0039a5c3ea20bfcc",
+   "size": 96197320
   }
  }
 }
