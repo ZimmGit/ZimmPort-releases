@@ -1,17 +1,17 @@
 {
- "version": "2.09.0",
- "notes": "Rent on the HUD and each unit's rent story on Portfolio, with a suggested next rent and market estimates; one tenant across several leases; units you use yourself; a map with flood zones; an address box with suggestions; each box saves on its own; automatic backups; Portfolio for statements with no property code.",
+ "version": "2.10.0",
+ "notes": "- 2026-12-07 \u2014 2.10.0 started: HUD chart buttons stay put, RentCast values and rents held to a higher bar, an installer in use never ejected (all ready for review); Rent Advisor mockup with Nicholas; new layout moved to 2.11.0; Rent Advisor built, Portfolio Value figures built and its look with Nicholas; Portfolio Value built with its toggle; HUD charts no longer squashed by a huge month Kept of",
  "min_macos": "14.0",
  "assets": {
   "x86_64": {
-   "url": "https://github.com/ZimmGit/ZimmPort-releases/releases/download/v2.09.0/ZimmPort-2.09.0-Intel.dmg",
-   "sha256": "fe2431c05e6ba6de27d1e257f62367c04bc365698248481618cbf95aefb87afb",
-   "size": 102961347
+   "url": "https://github.com/ZimmGit/ZimmPort-releases/releases/download/v2.10.0/ZimmPort-2.10.0-Intel.dmg",
+   "sha256": "ba267a19abe8846fe1fa550a17b60386a6d4998ed7c09f956cb3bcb54e64159e",
+   "size": 103023039
   },
   "arm64": {
-   "url": "https://github.com/ZimmGit/ZimmPort-releases/releases/download/v2.09.0/ZimmPort-2.09.0-AppleSilicon.dmg",
-   "sha256": "fd5b8d47408934b63c71ca1781faffb7a2ebfe180eb7ab4707722f52d058f7b1",
-   "size": 96964985
+   "url": "https://github.com/ZimmGit/ZimmPort-releases/releases/download/v2.10.0/ZimmPort-2.10.0-AppleSilicon.dmg",
+   "sha256": "d256ceebf0e4f2e23dbad6d8b364b092225a535e5d810acbac024e97cc634c9b",
+   "size": 97017691
   }
  }
 }
