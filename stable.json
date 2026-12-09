@@ -1,17 +1,17 @@
 {
- "version": "1.102.0",
- "notes": "Settings \u203a Start page -- Upload by default, or any page, or the page last used (Nicholas: launching \"somewhere different each time\"); updates fetched with the Mac's curl -- in the built 1.101 the bundled Python had no trusted certificates and every update check failed quietly; found in 1.101's first-run log. Dad's package re-synced with 1.102.",
+ "version": "2.11.0",
+ "notes": "A new menu in the order you work, and one To do list from every page. Upload is a shelf of your statements, and Data shows where the money came from and went. Name a property on its Portfolio page, see gains and losses on each building, and narrow a rent range. Settings has a switch for each outside service, and there is a one-minute tour.",
  "min_macos": "14.0",
  "assets": {
   "x86_64": {
-   "url": "https://github.com/ZimmGit/ZimmPort-releases/releases/download/v1.102.0/ZimmPort-1.102.0-Intel.dmg",
-   "sha256": "d1e2f81293328a903d8829d0169722ca9f3131c0f65091b4c90d0ee3d0265e20",
-   "size": 102109017
+   "url": "https://github.com/ZimmGit/ZimmPort-releases/releases/download/v2.11.0/ZimmPort-2.11.0-Intel.dmg",
+   "sha256": "90ed559256f1185fdddf3a42afa7a26b46f33f8052c88965789518254954fe8f",
+   "size": 103067843
   },
   "arm64": {
-   "url": "https://github.com/ZimmGit/ZimmPort-releases/releases/download/v1.102.0/ZimmPort-1.102.0-AppleSilicon.dmg",
-   "sha256": "8b5ed07c6938f1a3ff430edc4d026237f99bbe4984c71dda1ae760e597454fc3",
-   "size": 96111470
+   "url": "https://github.com/ZimmGit/ZimmPort-releases/releases/download/v2.11.0/ZimmPort-2.11.0-AppleSilicon.dmg",
+   "sha256": "dc3b92a3da697ca2cebf21fcfe3e22c39df6028219563c93647f6727ca9f615b",
+   "size": 97060362
   }
  }
 }
