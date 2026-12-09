@@ -1,17 +1,17 @@
 {
- "version": "2.10.0",
- "notes": "- 2026-12-07 \u2014 2.10.0 started: HUD chart buttons stay put, RentCast values and rents held to a higher bar, an installer in use never ejected (all ready for review); Rent Advisor mockup with Nicholas; new layout moved to 2.11.0; Rent Advisor built, Portfolio Value figures built and its look with Nicholas; Portfolio Value built with its toggle; HUD charts no longer squashed by a huge month Kept of",
+ "version": "2.11.0",
+ "notes": "A new menu in the order you work, and one To do list from every page. Upload is a shelf of your statements, and Data shows where the money came from and went. Name a property on its Portfolio page, see gains and losses on each building, and narrow a rent range. Settings has a switch for each outside service, and there is a one-minute tour.",
  "min_macos": "14.0",
  "assets": {
   "x86_64": {
-   "url": "https://github.com/ZimmGit/ZimmPort-releases/releases/download/v2.10.0/ZimmPort-2.10.0-Intel.dmg",
-   "sha256": "ba267a19abe8846fe1fa550a17b60386a6d4998ed7c09f956cb3bcb54e64159e",
-   "size": 103023039
+   "url": "https://github.com/ZimmGit/ZimmPort-releases/releases/download/v2.11.0/ZimmPort-2.11.0-Intel.dmg",
+   "sha256": "90ed559256f1185fdddf3a42afa7a26b46f33f8052c88965789518254954fe8f",
+   "size": 103067843
   },
   "arm64": {
-   "url": "https://github.com/ZimmGit/ZimmPort-releases/releases/download/v2.10.0/ZimmPort-2.10.0-AppleSilicon.dmg",
-   "sha256": "d256ceebf0e4f2e23dbad6d8b364b092225a535e5d810acbac024e97cc634c9b",
-   "size": 97017691
+   "url": "https://github.com/ZimmGit/ZimmPort-releases/releases/download/v2.11.0/ZimmPort-2.11.0-AppleSilicon.dmg",
+   "sha256": "dc3b92a3da697ca2cebf21fcfe3e22c39df6028219563c93647f6727ca9f615b",
+   "size": 97060362
   }
  }
 }
