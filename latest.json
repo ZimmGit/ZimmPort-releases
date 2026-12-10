@@ -1,17 +1,17 @@
 {
- "version": "2.13.0",
- "notes": "Rent ranges in seasonal areas leave out winter rentals, so they reflect a year-round lease, and Rent Advisor lists the homes RentCast compared yours with, to strike out or put back. You can add your own RentCast key in Settings under Outside Services. A lease end you type now sets when to look at the rent, and Since you bought starts at what you paid.",
+ "version": "2.14.0",
+ "notes": "Portfolio, Rent Advisor and the HUD now say whether RentCast is on, with a button straight to where you turn it on and add your key. The HUD names a month your statements only partly cover and the rent left out of its totals. A yearly lease raise that never came says \"Check the lease\". Rent Advisor says when a unit's listings arrive, and redraws when RentCast answers.",
  "min_macos": "14.0",
  "assets": {
   "x86_64": {
-   "url": "https://github.com/ZimmGit/ZimmPort-releases/releases/download/v2.13.0/ZimmPort-2.13.0-Intel.dmg",
-   "sha256": "9f55cd635b654a69f88f46c488c4a977c3f3086ae22797848215a7f2db0fdc27",
-   "size": 103577980
+   "url": "https://github.com/ZimmGit/ZimmPort-releases/releases/download/v2.14.0/ZimmPort-2.14.0-Intel.dmg",
+   "sha256": "d40d04ac05d7c205b022382525a93eb16f1a0607546f99e8ad07f038e406df90",
+   "size": 103580942
   },
   "arm64": {
-   "url": "https://github.com/ZimmGit/ZimmPort-releases/releases/download/v2.13.0/ZimmPort-2.13.0-AppleSilicon.dmg",
-   "sha256": "e2ca3f88c787e6033c206923945b98c3c19acd84b48cc722e116448fb45dde81",
-   "size": 97535656
+   "url": "https://github.com/ZimmGit/ZimmPort-releases/releases/download/v2.14.0/ZimmPort-2.14.0-AppleSilicon.dmg",
+   "sha256": "2ecfffbb388382b576d606373a490a4c5ddc16ca21e797b24e73794e66ac9617",
+   "size": 97538378
   }
  }
 }
