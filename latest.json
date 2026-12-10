@@ -1,17 +1,17 @@
 {
- "version": "2.12.0",
- "notes": "Rent ranges in seasonal areas leave out winter rentals, so they reflect a year-round lease. Rent Advisor now lists the homes RentCast compared yours with: strike out any that aren't like yours, or put one back. RentCast's guess at your home's size is shown so you can correct it, and you can add your own RentCast key in Settings under Outside Services.",
+ "version": "2.13.0",
+ "notes": "Rent ranges in seasonal areas leave out winter rentals, so they reflect a year-round lease, and Rent Advisor lists the homes RentCast compared yours with, to strike out or put back. You can add your own RentCast key in Settings under Outside Services. A lease end you type now sets when to look at the rent, and Since you bought starts at what you paid.",
  "min_macos": "14.0",
  "assets": {
   "x86_64": {
-   "url": "https://github.com/ZimmGit/ZimmPort-releases/releases/download/v2.12.0/ZimmPort-2.12.0-Intel.dmg",
-   "sha256": "5d10077722fccf80c1275b32c24f61c52e8decec0a59cb8727b12e7c15b3b67d",
-   "size": 103572770
+   "url": "https://github.com/ZimmGit/ZimmPort-releases/releases/download/v2.13.0/ZimmPort-2.13.0-Intel.dmg",
+   "sha256": "9f55cd635b654a69f88f46c488c4a977c3f3086ae22797848215a7f2db0fdc27",
+   "size": 103577980
   },
   "arm64": {
-   "url": "https://github.com/ZimmGit/ZimmPort-releases/releases/download/v2.12.0/ZimmPort-2.12.0-AppleSilicon.dmg",
-   "sha256": "4585660de35a3d9fc9b1cca18b38da738c712b132e615be956514f270f64abd2",
-   "size": 97533235
+   "url": "https://github.com/ZimmGit/ZimmPort-releases/releases/download/v2.13.0/ZimmPort-2.13.0-AppleSilicon.dmg",
+   "sha256": "e2ca3f88c787e6033c206923945b98c3c19acd84b48cc722e116448fb45dde81",
+   "size": 97535656
   }
  }
 }
