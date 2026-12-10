@@ -1,17 +1,17 @@
 {
- "version": "2.11.0",
- "notes": "A new menu in the order you work, and one To do list from every page. Upload is a shelf of your statements, and Data shows where the money came from and went. Name a property on its Portfolio page, see gains and losses on each building, and narrow a rent range. Settings has a switch for each outside service, and there is a one-minute tour.",
+ "version": "2.13.0",
+ "notes": "Rent ranges in seasonal areas leave out winter rentals, so they reflect a year-round lease, and Rent Advisor lists the homes RentCast compared yours with, to strike out or put back. You can add your own RentCast key in Settings under Outside Services. A lease end you type now sets when to look at the rent, and Since you bought starts at what you paid.",
  "min_macos": "14.0",
  "assets": {
   "x86_64": {
-   "url": "https://github.com/ZimmGit/ZimmPort-releases/releases/download/v2.11.0/ZimmPort-2.11.0-Intel.dmg",
-   "sha256": "90ed559256f1185fdddf3a42afa7a26b46f33f8052c88965789518254954fe8f",
-   "size": 103067843
+   "url": "https://github.com/ZimmGit/ZimmPort-releases/releases/download/v2.13.0/ZimmPort-2.13.0-Intel.dmg",
+   "sha256": "9f55cd635b654a69f88f46c488c4a977c3f3086ae22797848215a7f2db0fdc27",
+   "size": 103577980
   },
   "arm64": {
-   "url": "https://github.com/ZimmGit/ZimmPort-releases/releases/download/v2.11.0/ZimmPort-2.11.0-AppleSilicon.dmg",
-   "sha256": "dc3b92a3da697ca2cebf21fcfe3e22c39df6028219563c93647f6727ca9f615b",
-   "size": 97060362
+   "url": "https://github.com/ZimmGit/ZimmPort-releases/releases/download/v2.13.0/ZimmPort-2.13.0-AppleSilicon.dmg",
+   "sha256": "e2ca3f88c787e6033c206923945b98c3c19acd84b48cc722e116448fb45dde81",
+   "size": 97535656
   }
  }
 }
