@@ -1,17 +1,17 @@
 {
- "version": "2.15.0",
- "notes": "QuickBooks fix: imports need a customer on the Accounts Receivable lines. Add yours under Settings, QuickBooks Accounts, before your next import. Also new: a Year-end page that totals your statements for your accountant and makes a PDF report; a Proof on Output that checks each period against its statements; and links between a property's pages.",
+ "version": "2.15.1",
+ "notes": "Add a unit on Portfolio, even one whose rent is paid straight to you. Mark a property as a home or a shop. The HUD lets you say why a unit shows no rent. Rent Advisor is now Market Rents: it compares, and handles many areas. Bounced rent comes off the rent. Year-end leads with the money and names missing statements, and its reports save in Documents.",
  "min_macos": "14.0",
  "assets": {
   "x86_64": {
-   "url": "https://github.com/ZimmGit/ZimmPort-releases/releases/download/v2.15.0/ZimmPort-2.15.0-Intel.dmg",
-   "sha256": "82ca8b8256cfc39ebd405d4e4656e6ce80d79f38eec7901708e1283daeec0b8f",
-   "size": 103585663
+   "url": "https://github.com/ZimmGit/ZimmPort-releases/releases/download/v2.15.1/ZimmPort-2.15.1-Intel.dmg",
+   "sha256": "9ac28d64744f9bdffafc09e7c4b46bb9ee7a6f6bdb1e35da6b6a4d46dc17394a",
+   "size": 103652355
   },
   "arm64": {
-   "url": "https://github.com/ZimmGit/ZimmPort-releases/releases/download/v2.15.0/ZimmPort-2.15.0-AppleSilicon.dmg",
-   "sha256": "2c1ad31eec04d5ec743a0c4d9248bb191c80fbde51366e40544e082b61118711",
-   "size": 97654621
+   "url": "https://github.com/ZimmGit/ZimmPort-releases/releases/download/v2.15.1/ZimmPort-2.15.1-AppleSilicon.dmg",
+   "sha256": "eb50a41ad4979da7b9a710cdcb6b5e8fa98f9eec4712f51737ff91b8c1dbf134",
+   "size": 97710078
   }
  }
 }
