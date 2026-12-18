@@ -1,17 +1,17 @@
 {
- "version": "2.16.0",
- "notes": "A new look on the HUD, Data, Upload and Year-end. The HUD opens on an Overview, with What changed and Details a click away, and you can pin up to four things to it. Data shows where each property's rent went: net after bills, and each bill. Upload names the month it's waiting for. Settings stays still, with Find a setting.",
+ "version": "2.17.0",
+ "notes": "Output is now Export books, with a new look: the months, the entry, what to make, and the files, each in its own section. When an entry doesn't balance, it says why. Its Excel workbook is still made; for QuickBooks, you can now choose to send it with the difference on your Suspense account, marked to be resolved.",
  "min_macos": "14.0",
  "assets": {
   "x86_64": {
-   "url": "https://github.com/ZimmGit/ZimmPort-releases/releases/download/v2.16.0/ZimmPort-2.16.0-Intel.dmg",
-   "sha256": "5eca1eca8c06b28e79bc7d323ea19469211b7f9ca049308d753ea6aa96e06039",
-   "size": 103770360
+   "url": "https://github.com/ZimmGit/ZimmPort-releases/releases/download/v2.17.0/ZimmPort-2.17.0-Intel.dmg",
+   "sha256": "4fc8024141782c8d976f1b9d3659930013c2bc723116555fa85919a4e7f59b08",
+   "size": 103772889
   },
   "arm64": {
-   "url": "https://github.com/ZimmGit/ZimmPort-releases/releases/download/v2.16.0/ZimmPort-2.16.0-AppleSilicon.dmg",
-   "sha256": "bf5832ec1cb94da10dc83e78878fa5bb5e51e74a1e8f60d9fa6b00016e05b9c7",
-   "size": 97793148
+   "url": "https://github.com/ZimmGit/ZimmPort-releases/releases/download/v2.17.0/ZimmPort-2.17.0-AppleSilicon.dmg",
+   "sha256": "5da436bbeb044570743f455b9bdedc7d3f33bc266704c3b045752240e45f4a4b",
+   "size": 97804075
   }
  }
 }
