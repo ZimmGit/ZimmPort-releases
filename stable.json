@@ -1,17 +1,17 @@
 {
- "version": "2.15.1",
- "notes": "Add a unit on Portfolio, even one whose rent is paid straight to you. Mark a property as a home or a shop. The HUD lets you say why a unit shows no rent. Rent Advisor is now Market Rents: it compares, and handles many areas. Bounced rent comes off the rent. Year-end leads with the money and names missing statements, and its reports save in Documents.",
+ "version": "2.16.0",
+ "notes": "A new look on the HUD, Data, Upload and Year-end. The HUD opens on an Overview, with What changed and Details a click away, and you can pin up to four things to it. Data shows where each property's rent went: net after bills, and each bill. Upload names the month it's waiting for. Settings stays still, with Find a setting.",
  "min_macos": "14.0",
  "assets": {
   "x86_64": {
-   "url": "https://github.com/ZimmGit/ZimmPort-releases/releases/download/v2.15.1/ZimmPort-2.15.1-Intel.dmg",
-   "sha256": "9ac28d64744f9bdffafc09e7c4b46bb9ee7a6f6bdb1e35da6b6a4d46dc17394a",
-   "size": 103652355
+   "url": "https://github.com/ZimmGit/ZimmPort-releases/releases/download/v2.16.0/ZimmPort-2.16.0-Intel.dmg",
+   "sha256": "5eca1eca8c06b28e79bc7d323ea19469211b7f9ca049308d753ea6aa96e06039",
+   "size": 103770360
   },
   "arm64": {
-   "url": "https://github.com/ZimmGit/ZimmPort-releases/releases/download/v2.15.1/ZimmPort-2.15.1-AppleSilicon.dmg",
-   "sha256": "eb50a41ad4979da7b9a710cdcb6b5e8fa98f9eec4712f51737ff91b8c1dbf134",
-   "size": 97710078
+   "url": "https://github.com/ZimmGit/ZimmPort-releases/releases/download/v2.16.0/ZimmPort-2.16.0-AppleSilicon.dmg",
+   "sha256": "bf5832ec1cb94da10dc83e78878fa5bb5e51e74a1e8f60d9fa6b00016e05b9c7",
+   "size": 97793148
   }
  }
 }
