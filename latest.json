@@ -1,17 +1,17 @@
 {
- "version": "2.17.0",
- "notes": "Output is now Export books, with a new look: the months, the entry, what to make, and the files, each in its own section. When an entry doesn't balance, it says why. Its Excel workbook is still made; for QuickBooks, you can now choose to send it with the difference on your Suspense account, marked to be resolved.",
+ "version": "2.17.1",
+ "notes": "Fixes. Data shows all your recent months again after you make your files, and keeps them when you switch programs. ZimmPort closes right away instead of sitting in the Dock. On Export books it's plainer what is picked, the buttons that make files are gold, and when they're ready one click shows you the files themselves.",
  "min_macos": "14.0",
  "assets": {
   "x86_64": {
-   "url": "https://github.com/ZimmGit/ZimmPort-releases/releases/download/v2.17.0/ZimmPort-2.17.0-Intel.dmg",
-   "sha256": "4fc8024141782c8d976f1b9d3659930013c2bc723116555fa85919a4e7f59b08",
-   "size": 103772889
+   "url": "https://github.com/ZimmGit/ZimmPort-releases/releases/download/v2.17.1/ZimmPort-2.17.1-Intel.dmg",
+   "sha256": "f7266e39c8b27cd96c8f643f257da077131f3e11c4185cae8f4b84d3aacc96a3",
+   "size": 103768321
   },
   "arm64": {
-   "url": "https://github.com/ZimmGit/ZimmPort-releases/releases/download/v2.17.0/ZimmPort-2.17.0-AppleSilicon.dmg",
-   "sha256": "5da436bbeb044570743f455b9bdedc7d3f33bc266704c3b045752240e45f4a4b",
-   "size": 97804075
+   "url": "https://github.com/ZimmGit/ZimmPort-releases/releases/download/v2.17.1/ZimmPort-2.17.1-AppleSilicon.dmg",
+   "sha256": "e717cfa9f5163e15c1bd3406a889ebb8421b8fe5bf709015fe672a3dddbbec77",
+   "size": 97804158
   }
  }
 }
