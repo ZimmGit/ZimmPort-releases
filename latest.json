@@ -1,17 +1,17 @@
 {
- "version": "2.17.1",
- "notes": "Fixes. Data shows all your recent months again after you make your files, and keeps them when you switch programs. ZimmPort closes right away instead of sitting in the Dock. On Export books it's plainer what is picked, the buttons that make files are gold, and when they're ready one click shows you the files themselves.",
+ "version": "2.18.0",
+ "notes": "A simpler layout with six pages. Properties now holds Portfolio and Market Rents, and each property has its own page. Reports holds Export books and Year-end. Choose a program, an owner or a month at the top and it follows you. Find anything (Command-K) takes you to a month, a property or a payee. Every page has the same look: gold is what you kept, blue is bills.",
  "min_macos": "14.0",
  "assets": {
   "x86_64": {
-   "url": "https://github.com/ZimmGit/ZimmPort-releases/releases/download/v2.17.1/ZimmPort-2.17.1-Intel.dmg",
-   "sha256": "f7266e39c8b27cd96c8f643f257da077131f3e11c4185cae8f4b84d3aacc96a3",
-   "size": 103768321
+   "url": "https://github.com/ZimmGit/ZimmPort-releases/releases/download/v2.18.0/ZimmPort-2.18.0-Intel.dmg",
+   "sha256": "f5d278ddd12e3e047e863d5110d9f02effa29fdaef23fe75d53516e701ff03cd",
+   "size": 103903417
   },
   "arm64": {
-   "url": "https://github.com/ZimmGit/ZimmPort-releases/releases/download/v2.17.1/ZimmPort-2.17.1-AppleSilicon.dmg",
-   "sha256": "e717cfa9f5163e15c1bd3406a889ebb8421b8fe5bf709015fe672a3dddbbec77",
-   "size": 97804158
+   "url": "https://github.com/ZimmGit/ZimmPort-releases/releases/download/v2.18.0/ZimmPort-2.18.0-AppleSilicon.dmg",
+   "sha256": "62012d2955faa7b17ffe72ef3407a8b4525a982a3edb9e55599b76d9256614ef",
+   "size": 97928653
   }
  }
 }
