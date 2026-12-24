@@ -1,17 +1,17 @@
 {
- "version": "2.17.1",
- "notes": "Fixes. Data shows all your recent months again after you make your files, and keeps them when you switch programs. ZimmPort closes right away instead of sitting in the Dock. On Export books it's plainer what is picked, the buttons that make files are gold, and when they're ready one click shows you the files themselves.",
+ "version": "2.18.1",
+ "notes": "What\u2019s new now opens once after an update and stays in Settings, under Updates. Setting up has a step for QuickBooks: your account names and the customer it asks for, together. An entry\u2019s two Accounts Receivable lines can go to QuickBooks as one. The tour points out Find anything (Command-K).",
  "min_macos": "14.0",
  "assets": {
   "x86_64": {
-   "url": "https://github.com/ZimmGit/ZimmPort-releases/releases/download/v2.17.1/ZimmPort-2.17.1-Intel.dmg",
-   "sha256": "f7266e39c8b27cd96c8f643f257da077131f3e11c4185cae8f4b84d3aacc96a3",
-   "size": 103768321
+   "url": "https://github.com/ZimmGit/ZimmPort-releases/releases/download/v2.18.1/ZimmPort-2.18.1-Intel.dmg",
+   "sha256": "a5aaf5dd403abd0ab21526642a5a61620739423e4bc30cadb0f4c9ffd24505d5",
+   "size": 103919009
   },
   "arm64": {
-   "url": "https://github.com/ZimmGit/ZimmPort-releases/releases/download/v2.17.1/ZimmPort-2.17.1-AppleSilicon.dmg",
-   "sha256": "e717cfa9f5163e15c1bd3406a889ebb8421b8fe5bf709015fe672a3dddbbec77",
-   "size": 97804158
+   "url": "https://github.com/ZimmGit/ZimmPort-releases/releases/download/v2.18.1/ZimmPort-2.18.1-AppleSilicon.dmg",
+   "sha256": "66b27b2e43e4ef88eecde49964f38214ee164c26831ea93c7d26cd5dc3fcb848",
+   "size": 97957965
   }
  }
 }
