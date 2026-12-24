@@ -1,17 +1,17 @@
 {
- "version": "2.18.0",
- "notes": "A simpler layout with six pages. Properties now holds Portfolio and Market Rents, and each property has its own page. Reports holds Export books and Year-end. Choose a program, an owner or a month at the top and it follows you. Find anything (Command-K) takes you to a month, a property or a payee. Every page has the same look: gold is what you kept, blue is bills.",
+ "version": "2.18.1",
+ "notes": "What\u2019s new now opens once after an update and stays in Settings, under Updates. Setting up has a step for QuickBooks: your account names and the customer it asks for, together. An entry\u2019s two Accounts Receivable lines can go to QuickBooks as one. The tour points out Find anything (Command-K).",
  "min_macos": "14.0",
  "assets": {
   "x86_64": {
-   "url": "https://github.com/ZimmGit/ZimmPort-releases/releases/download/v2.18.0/ZimmPort-2.18.0-Intel.dmg",
-   "sha256": "f5d278ddd12e3e047e863d5110d9f02effa29fdaef23fe75d53516e701ff03cd",
-   "size": 103903417
+   "url": "https://github.com/ZimmGit/ZimmPort-releases/releases/download/v2.18.1/ZimmPort-2.18.1-Intel.dmg",
+   "sha256": "a5aaf5dd403abd0ab21526642a5a61620739423e4bc30cadb0f4c9ffd24505d5",
+   "size": 103919009
   },
   "arm64": {
-   "url": "https://github.com/ZimmGit/ZimmPort-releases/releases/download/v2.18.0/ZimmPort-2.18.0-AppleSilicon.dmg",
-   "sha256": "62012d2955faa7b17ffe72ef3407a8b4525a982a3edb9e55599b76d9256614ef",
-   "size": 97928653
+   "url": "https://github.com/ZimmGit/ZimmPort-releases/releases/download/v2.18.1/ZimmPort-2.18.1-AppleSilicon.dmg",
+   "sha256": "66b27b2e43e4ef88eecde49964f38214ee164c26831ea93c7d26cd5dc3fcb848",
+   "size": 97957965
   }
  }
 }
