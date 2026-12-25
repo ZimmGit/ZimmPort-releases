@@ -1,17 +1,17 @@
 {
- "version": "2.18.1",
- "notes": "What\u2019s new now opens once after an update and stays in Settings, under Updates. Setting up has a step for QuickBooks: your account names and the customer it asks for, together. An entry\u2019s two Accounts Receivable lines can go to QuickBooks as one. The tour points out Find anything (Command-K).",
+ "version": "2.18.4",
+ "notes": "Market Rents counts the units below market the same way at the top and in its list, and groups them under headings. Setup is one line on Home with its steps under it. Portfolio cards are shorter, and each notice is said once.",
  "min_macos": "14.0",
  "assets": {
   "x86_64": {
-   "url": "https://github.com/ZimmGit/ZimmPort-releases/releases/download/v2.18.1/ZimmPort-2.18.1-Intel.dmg",
-   "sha256": "a5aaf5dd403abd0ab21526642a5a61620739423e4bc30cadb0f4c9ffd24505d5",
-   "size": 103919009
+   "url": "https://github.com/ZimmGit/ZimmPort-releases/releases/download/v2.18.4/ZimmPort-2.18.4-Intel.dmg",
+   "sha256": "abc25462355aa767ff86b450e1825ec01ad384ed04801a061e3d72563d881424",
+   "size": 103929147
   },
   "arm64": {
-   "url": "https://github.com/ZimmGit/ZimmPort-releases/releases/download/v2.18.1/ZimmPort-2.18.1-AppleSilicon.dmg",
-   "sha256": "66b27b2e43e4ef88eecde49964f38214ee164c26831ea93c7d26cd5dc3fcb848",
-   "size": 97957965
+   "url": "https://github.com/ZimmGit/ZimmPort-releases/releases/download/v2.18.4/ZimmPort-2.18.4-AppleSilicon.dmg",
+   "sha256": "667293b0a32133a01f2297d88984ce9155ba7b39a7f1e5bdb52a42b321931be5",
+   "size": 97960026
   }
  }
 }
