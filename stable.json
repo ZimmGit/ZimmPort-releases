@@ -1,17 +1,17 @@
 {
- "version": "2.18.1",
- "notes": "What\u2019s new now opens once after an update and stays in Settings, under Updates. Setting up has a step for QuickBooks: your account names and the customer it asks for, together. An entry\u2019s two Accounts Receivable lines can go to QuickBooks as one. The tour points out Find anything (Command-K).",
+ "version": "2.21.0",
+ "notes": "A property whose statements show only rent now has a figure in ROI: its rent before costs, in gray. Type in what it costs you a year and it gets a real ROI. The rent chart no longer cuts off a larger rent.",
  "min_macos": "14.0",
  "assets": {
   "x86_64": {
-   "url": "https://github.com/ZimmGit/ZimmPort-releases/releases/download/v2.18.1/ZimmPort-2.18.1-Intel.dmg",
-   "sha256": "a5aaf5dd403abd0ab21526642a5a61620739423e4bc30cadb0f4c9ffd24505d5",
-   "size": 103919009
+   "url": "https://github.com/ZimmGit/ZimmPort-releases/releases/download/v2.21.0/ZimmPort-2.21.0-Intel.dmg",
+   "sha256": "7ac68475fcc6012045b5a341c5d59d29c1e92fffd48742ed61668b8e6d26d16f",
+   "size": 104053402
   },
   "arm64": {
-   "url": "https://github.com/ZimmGit/ZimmPort-releases/releases/download/v2.18.1/ZimmPort-2.18.1-AppleSilicon.dmg",
-   "sha256": "66b27b2e43e4ef88eecde49964f38214ee164c26831ea93c7d26cd5dc3fcb848",
-   "size": 97957965
+   "url": "https://github.com/ZimmGit/ZimmPort-releases/releases/download/v2.21.0/ZimmPort-2.21.0-AppleSilicon.dmg",
+   "sha256": "c9b06833582f31b6888c9c50bfcd6d1b8e753f34ebe4990e7a5efee76925b52b",
+   "size": 98095753
   }
  }
 }
