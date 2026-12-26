@@ -1,17 +1,17 @@
 {
- "version": "2.18.4",
- "notes": "Market Rents counts the units below market the same way at the top and in its list, and groups them under headings. Setup is one line on Home with its steps under it. Portfolio cards are shorter, and each notice is said once.",
+ "version": "2.21.0",
+ "notes": "A property whose statements show only rent now has a figure in ROI: its rent before costs, in gray. Type in what it costs you a year and it gets a real ROI. The rent chart no longer cuts off a larger rent.",
  "min_macos": "14.0",
  "assets": {
   "x86_64": {
-   "url": "https://github.com/ZimmGit/ZimmPort-releases/releases/download/v2.18.4/ZimmPort-2.18.4-Intel.dmg",
-   "sha256": "abc25462355aa767ff86b450e1825ec01ad384ed04801a061e3d72563d881424",
-   "size": 103929147
+   "url": "https://github.com/ZimmGit/ZimmPort-releases/releases/download/v2.21.0/ZimmPort-2.21.0-Intel.dmg",
+   "sha256": "7ac68475fcc6012045b5a341c5d59d29c1e92fffd48742ed61668b8e6d26d16f",
+   "size": 104053402
   },
   "arm64": {
-   "url": "https://github.com/ZimmGit/ZimmPort-releases/releases/download/v2.18.4/ZimmPort-2.18.4-AppleSilicon.dmg",
-   "sha256": "667293b0a32133a01f2297d88984ce9155ba7b39a7f1e5bdb52a42b321931be5",
-   "size": 97960026
+   "url": "https://github.com/ZimmGit/ZimmPort-releases/releases/download/v2.21.0/ZimmPort-2.21.0-AppleSilicon.dmg",
+   "sha256": "c9b06833582f31b6888c9c50bfcd6d1b8e753f34ebe4990e7a5efee76925b52b",
+   "size": 98095753
   }
  }
 }
